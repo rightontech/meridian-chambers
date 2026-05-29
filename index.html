@@ -1,0 +1,1662 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Meridian Chambers — Commercial Litigation & Corporate Advisory, Singapore
+    </title>
+    <meta
+      name="description"
+      content="Boutique commercial litigation and corporate advisory across Southeast Asia. Six partners. Marina Bay Financial Centre, Singapore."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --surface: #f7f6f2;
+        --card: #f0ede6;
+        --ink: #0f1923;
+        --ink-mid: #3a4550;
+        --muted: #7a8590;
+        --gold: #9a7d4a;
+        --gold-rule: rgba(154, 125, 74, 0.4);
+        --border: rgba(15, 25, 35, 0.08);
+        --navy: #0f1923;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Archivo", sans-serif;
+        font-weight: 400;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      /* ── NAV ── */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+        height: 68px;
+        display: flex;
+        align-items: center;
+        padding: 0 48px;
+      }
+
+      .nav-inner {
+        width: 100%;
+        max-width: 1320px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .nav-logo {
+        font-family: "Archivo", sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        letter-spacing: 0.12em;
+        color: var(--ink);
+        text-decoration: none;
+        text-transform: uppercase;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 36px;
+        list-style: none;
+      }
+
+      .nav-links a {
+        font-family: "Archivo", sans-serif;
+        font-size: 13px;
+        font-weight: 400;
+        color: var(--ink-mid);
+        text-decoration: none;
+        letter-spacing: 0.02em;
+        transition: color 0.25s ease;
+      }
+
+      .nav-links a:hover {
+        color: var(--ink);
+      }
+
+      .nav-cta {
+        font-family: "Archivo", sans-serif;
+        font-size: 12px;
+        font-weight: 500;
+        letter-spacing: 0.04em;
+        color: #fff;
+        background: var(--navy);
+        border: none;
+        padding: 9px 20px;
+        cursor: pointer;
+        text-decoration: none;
+        transition: background 0.25s ease;
+        white-space: nowrap;
+      }
+
+      .nav-cta:hover {
+        background: #1a2c3d;
+      }
+
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        background: none;
+        border: none;
+        padding: 4px;
+      }
+
+      .hamburger span {
+        display: block;
+        width: 24px;
+        height: 1.5px;
+        background: var(--ink);
+        transition: all 0.3s ease;
+      }
+
+      .mobile-menu {
+        display: none;
+        position: fixed;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+        padding: 32px 32px 40px;
+        z-index: 99;
+        transform: translateY(-10px);
+        opacity: 0;
+        transition: all 0.3s ease;
+      }
+
+      .mobile-menu.open {
+        display: block;
+        transform: translateY(0);
+        opacity: 1;
+      }
+
+      .mobile-menu a {
+        display: block;
+        font-family: "Archivo", sans-serif;
+        font-size: 15px;
+        font-weight: 400;
+        color: var(--ink-mid);
+        text-decoration: none;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .mobile-menu a:last-child {
+        border-bottom: none;
+      }
+
+      .mobile-menu .mob-cta {
+        display: inline-block;
+        margin-top: 24px;
+        font-family: "Archivo", sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+        color: #fff;
+        background: var(--navy);
+        padding: 12px 24px;
+        text-decoration: none;
+        border-bottom: none;
+      }
+
+      /* ── HERO ── */
+      #hero {
+        min-height: 100vh;
+        padding-top: 68px;
+        display: flex;
+      }
+
+      .hero-inner {
+        display: flex;
+        width: 100%;
+      }
+
+      .hero-left {
+        width: 55%;
+        padding: 80px 64px 80px 48px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        max-width: 760px;
+        margin: 0 auto 0 calc((100% - 1320px) / 2);
+        padding-left: max(48px, calc((100% - 1320px) / 2 + 48px));
+      }
+
+      .hero-eyebrow {
+        font-family: "Archivo", sans-serif;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.2em;
+        color: var(--gold);
+        text-transform: uppercase;
+        margin-bottom: 16px;
+      }
+
+      .hero-rule {
+        width: 100%;
+        height: 1px;
+        background: var(--gold-rule);
+        margin-bottom: 40px;
+      }
+
+      .hero-heading {
+        font-family: "EB Garamond", serif;
+        font-size: 56px;
+        font-weight: 400;
+        line-height: 1.3;
+        color: var(--ink);
+        margin-bottom: 28px;
+        max-width: 520px;
+      }
+
+      .hero-sub {
+        font-family: "Archivo", sans-serif;
+        font-size: 16px;
+        font-weight: 300;
+        color: var(--ink-mid);
+        max-width: 420px;
+        line-height: 1.7;
+        margin-bottom: 48px;
+      }
+
+      .hero-ctas {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .btn-primary {
+        font-family: "Archivo", sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 0.04em;
+        color: #fff;
+        background: var(--navy);
+        border: none;
+        padding: 14px 28px;
+        cursor: pointer;
+        text-decoration: none;
+        transition: background 0.25s ease;
+        display: inline-block;
+      }
+
+      .btn-primary:hover {
+        background: #1a2c3d;
+      }
+
+      .btn-outline {
+        font-family: "Archivo", sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 0.04em;
+        color: var(--navy);
+        background: transparent;
+        border: 1px solid var(--navy);
+        padding: 14px 28px;
+        cursor: pointer;
+        text-decoration: none;
+        transition: all 0.25s ease;
+        display: inline-block;
+        border-left: 3px solid transparent;
+      }
+
+      .btn-outline:hover {
+        border-left-color: var(--gold);
+      }
+
+      .hero-right {
+        width: 45%;
+        position: relative;
+        flex-shrink: 0;
+      }
+
+      .hero-right img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(15, 25, 35, 0.15);
+      }
+
+      /* ── SECTION SCAFFOLDING ── */
+      section {
+        padding: 100px 48px;
+      }
+
+      .section-inner {
+        max-width: 1320px;
+        margin: 0 auto;
+      }
+
+      .section-tag {
+        font-family: "Archivo", sans-serif;
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        color: var(--gold);
+        text-transform: uppercase;
+        margin-bottom: 16px;
+      }
+
+      .section-heading {
+        font-family: "EB Garamond", serif;
+        font-size: 42px;
+        font-weight: 400;
+        color: var(--ink);
+        line-height: 1.25;
+        margin-bottom: 56px;
+      }
+
+      /* ── PRACTICE AREAS ── */
+      #practice-areas {
+        background: var(--surface);
+      }
+
+      .practice-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2px;
+      }
+
+      .practice-card {
+        background: var(--card);
+        padding: 36px 32px 32px;
+        border-top: 2px solid var(--gold);
+        opacity: 0;
+        transform: translateY(24px);
+      }
+
+      .practice-name {
+        font-family: "EB Garamond", serif;
+        font-size: 22px;
+        font-weight: 400;
+        color: var(--ink);
+        margin-bottom: 14px;
+        line-height: 1.3;
+      }
+
+      .practice-desc {
+        font-family: "Archivo", sans-serif;
+        font-size: 13.5px;
+        font-weight: 300;
+        color: var(--ink-mid);
+        line-height: 1.7;
+        margin-bottom: 20px;
+      }
+
+      .practice-link {
+        font-family: "Archivo", sans-serif;
+        font-size: 12px;
+        font-weight: 500;
+        letter-spacing: 0.05em;
+        color: var(--gold);
+        text-decoration: none;
+        transition: color 0.2s ease;
+      }
+
+      .practice-link:hover {
+        color: #7a5f30;
+      }
+
+      /* ── PARTNERS ── */
+      #partners {
+        background: var(--bg);
+      }
+
+      .partners-list {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .partner-card {
+        background: var(--surface);
+        padding: 48px 52px;
+        display: grid;
+        grid-template-columns: 280px 1fr;
+        gap: 56px;
+        align-items: start;
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      .partner-left {
+        border-right: 1px solid var(--border);
+        padding-right: 40px;
+      }
+
+      .partner-name {
+        font-family: "EB Garamond", serif;
+        font-size: 26px;
+        font-weight: 400;
+        color: var(--ink);
+        line-height: 1.3;
+        margin-bottom: 8px;
+      }
+
+      .partner-title {
+        font-family: "Archivo", sans-serif;
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 16px;
+      }
+
+      .partner-credential {
+        font-family: "Archivo", sans-serif;
+        font-size: 13px;
+        font-weight: 300;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .partner-right {
+      }
+
+      .partner-bio {
+        font-family: "Archivo", sans-serif;
+        font-size: 15px;
+        font-weight: 300;
+        color: var(--ink-mid);
+        line-height: 1.75;
+        margin-bottom: 28px;
+      }
+
+      .partner-matters-label {
+        font-family: "Archivo", sans-serif;
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 12px;
+      }
+
+      .partner-matters {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .partner-matters li {
+        font-family: "Archivo", sans-serif;
+        font-size: 12px;
+        font-weight: 400;
+        color: var(--ink-mid);
+        background: var(--card);
+        padding: 5px 12px;
+        border: 1px solid var(--border);
+      }
+
+      /* ── OUR APPROACH ── */
+      #approach {
+        background: var(--navy);
+        position: relative;
+        overflow: hidden;
+        padding: 120px 48px;
+      }
+
+      .approach-bg {
+        position: absolute;
+        inset: 0;
+        background-image: url("https://images.unsplash.com/photo-1497366216548-37526070297c?w=1400&auto=format&fit=crop&q=80");
+        background-size: cover;
+        background-position: center;
+        opacity: 1;
+      }
+
+      .approach-overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(15, 25, 35, 0.88);
+      }
+
+      .approach-inner {
+        position: relative;
+        z-index: 1;
+        max-width: 1320px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .approach-tag {
+        font-family: "Archivo", sans-serif;
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        color: var(--gold);
+        text-transform: uppercase;
+        margin-bottom: 20px;
+      }
+
+      .approach-heading {
+        font-family: "EB Garamond", serif;
+        font-size: 42px;
+        font-weight: 400;
+        color: #fff;
+        margin-bottom: 40px;
+        line-height: 1.25;
+      }
+
+      .approach-rule {
+        width: 48px;
+        height: 1px;
+        background: var(--gold);
+        margin: 0 auto 40px;
+      }
+
+      .approach-text {
+        font-family: "Archivo", sans-serif;
+        font-size: 18px;
+        font-weight: 300;
+        color: rgba(255, 255, 255, 0.82);
+        max-width: 680px;
+        margin: 0 auto;
+        line-height: 1.8;
+      }
+
+      /* ── SELECTED MATTERS ── */
+      #matters {
+        background: var(--surface);
+      }
+
+      .matters-note {
+        font-family: "EB Garamond", serif;
+        font-size: 15px;
+        font-style: italic;
+        color: var(--muted);
+        margin-top: -36px;
+        margin-bottom: 48px;
+      }
+
+      .matters-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2px;
+      }
+
+      .matter-card {
+        background: var(--bg);
+        padding: 40px 36px;
+        border-top: 1px solid var(--border);
+        opacity: 0;
+        transform: translateY(18px);
+      }
+
+      .matter-type {
+        font-family: "Archivo", sans-serif;
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 16px;
+      }
+
+      .matter-title {
+        font-family: "EB Garamond", serif;
+        font-size: 22px;
+        font-weight: 400;
+        color: var(--ink);
+        margin-bottom: 12px;
+        line-height: 1.3;
+      }
+
+      .matter-geo {
+        font-family: "Archivo", sans-serif;
+        font-size: 11px;
+        font-weight: 400;
+        color: var(--muted);
+        letter-spacing: 0.06em;
+        margin-bottom: 14px;
+      }
+
+      .matter-desc {
+        font-family: "Archivo", sans-serif;
+        font-size: 14px;
+        font-weight: 300;
+        color: var(--ink-mid);
+        line-height: 1.7;
+      }
+
+      /* ── TESTIMONIALS ── */
+      #testimonials {
+        background: var(--bg);
+      }
+
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2px;
+      }
+
+      .testimonial-card {
+        background: var(--surface);
+        padding: 44px 36px;
+        border-top: 2px solid var(--gold-rule);
+        opacity: 0;
+        transform: translateY(18px);
+      }
+
+      .testimonial-quote {
+        font-family: "EB Garamond", serif;
+        font-size: 18px;
+        font-style: italic;
+        font-weight: 400;
+        color: var(--ink);
+        line-height: 1.75;
+        margin-bottom: 28px;
+      }
+
+      .testimonial-quote::before {
+        content: "\201C";
+        color: var(--gold);
+        font-size: 32px;
+        line-height: 0;
+        vertical-align: -12px;
+        margin-right: 4px;
+      }
+
+      .testimonial-attr {
+        font-family: "Archivo", sans-serif;
+        font-size: 12px;
+        font-weight: 400;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .testimonial-attr strong {
+        display: block;
+        font-weight: 500;
+        color: var(--ink-mid);
+        margin-bottom: 2px;
+        font-size: 12.5px;
+      }
+
+      /* ── SPEAK WITH US ── */
+      #contact {
+        background: var(--bg);
+        border-top: 1px solid var(--border);
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 380px 1fr;
+        gap: 80px;
+        align-items: start;
+      }
+
+      .contact-info-label {
+        font-family: "Archivo", sans-serif;
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 12px;
+      }
+
+      .contact-address {
+        font-family: "Archivo", sans-serif;
+        font-size: 14px;
+        font-weight: 300;
+        color: var(--ink-mid);
+        line-height: 1.8;
+        margin-bottom: 32px;
+      }
+
+      .contact-detail {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 32px;
+      }
+
+      .contact-detail a {
+        font-family: "Archivo", sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        color: var(--ink-mid);
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+
+      .contact-detail a:hover {
+        color: var(--ink);
+      }
+
+      .contact-hours {
+        font-family: "Archivo", sans-serif;
+        font-size: 13px;
+        font-weight: 300;
+        color: var(--muted);
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+      }
+
+      .contact-form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .form-group label {
+        font-family: "Archivo", sans-serif;
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        font-family: "Archivo", sans-serif;
+        font-size: 14px;
+        font-weight: 300;
+        color: var(--ink);
+        background: var(--surface);
+        border: 1px solid var(--border);
+        padding: 12px 16px;
+        outline: none;
+        transition: border-color 0.2s ease;
+        appearance: none;
+        -webkit-appearance: none;
+      }
+
+      .form-group input:focus,
+      .form-group select:focus,
+      .form-group textarea:focus {
+        border-color: var(--gold);
+      }
+
+      .form-group textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      .form-group select {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%237a8590' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 16px center;
+        padding-right: 40px;
+        cursor: pointer;
+      }
+
+      .btn-submit {
+        font-family: "Archivo", sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 0.06em;
+        color: #fff;
+        background: var(--navy);
+        border: none;
+        padding: 16px 36px;
+        cursor: pointer;
+        align-self: flex-start;
+        transition: background 0.25s ease;
+      }
+
+      .btn-submit:hover {
+        background: #1a2c3d;
+      }
+
+      /* ── FOOTER ── */
+      footer {
+        background: var(--bg);
+        border-top: 1px solid var(--border);
+        padding: 52px 48px;
+      }
+
+      .footer-inner {
+        max-width: 1320px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 48px;
+        align-items: end;
+      }
+
+      .footer-firm {
+        font-family: "Archivo", sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink);
+        margin-bottom: 12px;
+      }
+
+      .footer-addr {
+        font-family: "Archivo", sans-serif;
+        font-size: 13px;
+        font-weight: 300;
+        color: var(--muted);
+        line-height: 1.8;
+      }
+
+      .footer-addr a {
+        color: var(--muted);
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+
+      .footer-addr a:hover {
+        color: var(--ink);
+      }
+
+      .footer-right {
+        text-align: right;
+      }
+
+      .footer-est {
+        font-family: "Archivo", sans-serif;
+        font-size: 11px;
+        font-weight: 300;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+        margin-bottom: 8px;
+      }
+
+      .footer-credit {
+        font-family: "Archivo", sans-serif;
+        font-size: 11px;
+        font-weight: 300;
+        color: var(--muted);
+      }
+
+      .footer-credit a {
+        color: var(--muted);
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+
+      .footer-credit a:hover {
+        color: var(--gold);
+      }
+
+      /* ── RESPONSIVE ── */
+      @media (max-width: 1024px) {
+        section {
+          padding: 80px 32px;
+        }
+        nav {
+          padding: 0 32px;
+        }
+        footer {
+          padding: 44px 32px;
+        }
+
+        .hero-left {
+          padding: 64px 40px 64px 32px;
+          margin-left: 0;
+          padding-left: 32px;
+        }
+
+        .hero-heading {
+          font-size: 44px;
+        }
+
+        .practice-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .partner-card {
+          grid-template-columns: 220px 1fr;
+          gap: 36px;
+          padding: 36px 36px;
+        }
+
+        .testimonials-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .contact-grid {
+          grid-template-columns: 300px 1fr;
+          gap: 56px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        section {
+          padding: 72px 24px;
+        }
+        nav {
+          padding: 0 24px;
+          height: 60px;
+        }
+        footer {
+          padding: 40px 24px;
+        }
+
+        .nav-links,
+        .nav-cta {
+          display: none;
+        }
+        .hamburger {
+          display: flex;
+        }
+
+        #hero {
+          padding-top: 60px;
+          flex-direction: column;
+          min-height: auto;
+        }
+
+        .hero-inner {
+          flex-direction: column;
+        }
+
+        .hero-left {
+          width: 100%;
+          padding: 56px 24px 48px;
+          margin: 0;
+        }
+
+        .hero-heading {
+          font-size: 36px;
+        }
+        .hero-sub {
+          font-size: 15px;
+        }
+
+        .hero-right {
+          width: 100%;
+          height: 300px;
+          flex-shrink: 0;
+        }
+
+        .hero-ctas {
+          flex-direction: column;
+        }
+        .btn-primary,
+        .btn-outline {
+          text-align: center;
+        }
+
+        .practice-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .section-heading {
+          font-size: 34px;
+          margin-bottom: 40px;
+        }
+
+        .partner-card {
+          grid-template-columns: 1fr;
+          gap: 24px;
+          padding: 36px 24px;
+        }
+
+        .partner-left {
+          border-right: none;
+          padding-right: 0;
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--border);
+        }
+
+        .approach-heading {
+          font-size: 34px;
+        }
+        .approach-text {
+          font-size: 16px;
+        }
+
+        .matters-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .testimonials-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .contact-grid {
+          grid-template-columns: 1fr;
+          gap: 48px;
+        }
+
+        .form-row {
+          grid-template-columns: 1fr;
+        }
+
+        .footer-inner {
+          grid-template-columns: 1fr;
+          gap: 32px;
+        }
+
+        .footer-right {
+          text-align: left;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav id="main-nav" role="navigation" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo">Meridian Chambers</a>
+        <ul class="nav-links" role="list">
+          <li><a href="#practice-areas">Practice Areas</a></li>
+          <li><a href="#partners">Partners</a></li>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="nav-cta">Speak with a Partner →</a>
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div
+      class="mobile-menu"
+      id="mobile-menu"
+      role="dialog"
+      aria-label="Mobile navigation"
+    >
+      <a href="#practice-areas" onclick="closeMobileMenu()">Practice Areas</a>
+      <a href="#partners" onclick="closeMobileMenu()">Partners</a>
+      <a href="#approach" onclick="closeMobileMenu()">Approach</a>
+      <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+      <a href="#contact" class="mob-cta" onclick="closeMobileMenu()"
+        >Speak with a Partner →</a
+      >
+    </div>
+
+    <!-- HERO -->
+    <section id="hero" aria-label="Hero">
+      <div class="hero-inner">
+        <div class="hero-left" id="hero-content">
+          <p class="hero-eyebrow">Meridian Chambers</p>
+          <div class="hero-rule"></div>
+          <h1 class="hero-heading">
+            When the stakes are highest, clarity matters most.
+          </h1>
+          <p class="hero-sub">
+            Boutique commercial litigation and corporate advisory across
+            Southeast Asia. Six partners. Thirty years of combined expertise.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn-primary">Speak with a Partner</a>
+            <a href="#practice-areas" class="btn-outline">Our Practice Areas</a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <img
+            src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=1400&auto=format&fit=crop&q=80"
+            alt="Marina Bay, Singapore skyline"
+            loading="eager"
+          />
+          <div class="hero-overlay" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRACTICE AREAS -->
+    <section id="practice-areas" aria-labelledby="practice-heading">
+      <div class="section-inner">
+        <p class="section-tag">Expertise</p>
+        <h2 class="section-heading" id="practice-heading">Practice Areas</h2>
+        <div class="practice-grid" id="practice-grid">
+          <article class="practice-card">
+            <h3 class="practice-name">Commercial Litigation</h3>
+            <p class="practice-desc">
+              High-value disputes across Singapore and Hong Kong courts.
+              Cross-border matters, shareholder actions, and contractual claims
+              exceeding SGD 1 million.
+            </p>
+            <a href="#contact" class="practice-link">Learn More →</a>
+          </article>
+          <article class="practice-card">
+            <h3 class="practice-name">Corporate M&amp;A</h3>
+            <p class="practice-desc">
+              Acquisition structuring, due diligence coordination, and
+              transaction execution for inbound and outbound deals across ASEAN.
+            </p>
+            <a href="#contact" class="practice-link">Learn More →</a>
+          </article>
+          <article class="practice-card">
+            <h3 class="practice-name">Financial Services</h3>
+            <p class="practice-desc">
+              Regulatory advisory for fund managers, payment institutions, and
+              digital asset businesses operating under MAS licensing frameworks.
+            </p>
+            <a href="#contact" class="practice-link">Learn More →</a>
+          </article>
+          <article class="practice-card">
+            <h3 class="practice-name">Arbitration</h3>
+            <p class="practice-desc">
+              SIAC and ICC proceedings. Experienced in regional seat
+              arbitrations with awards enforced across multiple jurisdictions.
+            </p>
+            <a href="#contact" class="practice-link">Learn More →</a>
+          </article>
+          <article class="practice-card">
+            <h3 class="practice-name">Employment</h3>
+            <p class="practice-desc">
+              Executive terminations, restrictive covenant disputes, and
+              workplace investigations for regional employers and
+              multinationals.
+            </p>
+            <a href="#contact" class="practice-link">Learn More →</a>
+          </article>
+          <article class="practice-card">
+            <h3 class="practice-name">Regulatory Compliance</h3>
+            <p class="practice-desc">
+              Advisory on cross-border compliance obligations, enforcement
+              actions, and regulatory investigations across Southeast Asian
+              jurisdictions.
+            </p>
+            <a href="#contact" class="practice-link">Learn More →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTNERS -->
+    <section id="partners" aria-labelledby="partners-heading">
+      <div class="section-inner">
+        <p class="section-tag">Leadership</p>
+        <h2 class="section-heading" id="partners-heading">The Partners</h2>
+        <div class="partners-list">
+          <article class="partner-card">
+            <div class="partner-left">
+              <h3 class="partner-name">David Lim<br />Wei Jian</h3>
+              <p class="partner-title">Senior Partner, Commercial Litigation</p>
+              <p class="partner-credential">
+                Admitted Singapore Bar 1997<br />Former Deputy Public Prosecutor
+              </p>
+            </div>
+            <div class="partner-right">
+              <p class="partner-bio">
+                Lead counsel in over 80 High Court and Court of Appeal matters.
+                Mr Lim's practice spans complex shareholder disputes, joint
+                venture deadlocks, and cross-border fraud claims. As a former
+                Deputy Public Prosecutor, he brings an analytical rigour to
+                commercial matters that is rarely found in private practice.
+              </p>
+              <p class="partner-matters-label">Notable Matter Types</p>
+              <ul class="partner-matters">
+                <li>Shareholder oppression claims</li>
+                <li>Joint venture deadlock</li>
+                <li>Cross-border fraud recovery</li>
+                <li>Court of Appeal advocacy</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="partner-card">
+            <div class="partner-left">
+              <h3 class="partner-name">Priya<br />Subramaniam</h3>
+              <p class="partner-title">Senior Partner, Corporate & M&amp;A</p>
+              <p class="partner-credential">
+                LLM Columbia Law School<br />18 years ASEAN practice
+              </p>
+            </div>
+            <div class="partner-right">
+              <p class="partner-bio">
+                Ms Subramaniam has advised on over SGD 2.4 billion in
+                transaction value across technology, healthcare, and
+                infrastructure sectors. Her practice covers the full acquisition
+                lifecycle — from initial structuring through regulatory approval
+                to post-completion integration. She has particular depth across
+                Malaysia, Indonesia, and Vietnam.
+              </p>
+              <p class="partner-matters-label">Notable Matter Types</p>
+              <ul class="partner-matters">
+                <li>ASEAN cross-border M&amp;A</li>
+                <li>Private equity transactions</li>
+                <li>Healthcare sector acquisitions</li>
+                <li>Infrastructure deals</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="partner-card">
+            <div class="partner-left">
+              <h3 class="partner-name">James<br />Hargreaves</h3>
+              <p class="partner-title">
+                Partner, Arbitration & Financial Services
+              </p>
+              <p class="partner-credential">
+                Called to the Bar of England &amp; Wales<br />Singapore-admitted
+                2005
+              </p>
+            </div>
+            <div class="partner-right">
+              <p class="partner-bio">
+                A regular tribunal member at SIAC, Mr Hargreaves acts as both
+                counsel and arbitrator in commercial disputes across the region.
+                His financial services practice advises fund managers, payment
+                institutions, and digital asset operators on MAS regulatory
+                requirements, enforcement responses, and licensing strategy.
+              </p>
+              <p class="partner-matters-label">Notable Matter Types</p>
+              <ul class="partner-matters">
+                <li>SIAC &amp; ICC arbitrations</li>
+                <li>Financial products disputes</li>
+                <li>MAS regulatory matters</li>
+                <li>Digital asset licensing</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR APPROACH -->
+    <section id="approach" aria-labelledby="approach-heading">
+      <div class="approach-bg" aria-hidden="true"></div>
+      <div class="approach-overlay" aria-hidden="true"></div>
+      <div class="approach-inner">
+        <p class="approach-tag">Philosophy</p>
+        <h2 class="approach-heading" id="approach-heading">How We Work</h2>
+        <div class="approach-rule" aria-hidden="true"></div>
+        <p class="approach-text">
+          Meridian operates as a small team by choice. Every matter is led by a
+          partner from instruction to resolution — not passed to junior
+          associates once the retainer is signed. We work across borders but
+          advise with specificity: the regulatory landscape in Malaysia is not
+          Singapore, and Singapore is not Hong Kong. We know where the
+          distinctions matter and where they do not.
+        </p>
+      </div>
+    </section>
+
+    <!-- SELECTED MATTERS -->
+    <section id="matters" aria-labelledby="matters-heading">
+      <div class="section-inner">
+        <p class="section-tag">Track Record</p>
+        <h2 class="section-heading" id="matters-heading">Selected Matters</h2>
+        <p class="matters-note">
+          Client confidentiality is preserved. Descriptions reflect matter type
+          only.
+        </p>
+        <div class="matters-grid" id="matters-grid">
+          <article class="matter-card">
+            <p class="matter-type">Commercial Litigation</p>
+            <h3 class="matter-title">Cross-border shareholder dispute</h3>
+            <p class="matter-geo">Singapore / Hong Kong</p>
+            <p class="matter-desc">
+              Acted for majority shareholder in SGD 18M deadlock claim. Settled
+              at mediation within 8 months.
+            </p>
+          </article>
+
+          <article class="matter-card">
+            <p class="matter-type">Corporate M&amp;A</p>
+            <h3 class="matter-title">M&amp;A transaction advisory</h3>
+            <p class="matter-geo">Singapore acquirer, Malaysian target</p>
+            <p class="matter-desc">
+              Advised on SGD 45M acquisition of logistics business. Transaction
+              completed in 14 weeks.
+            </p>
+          </article>
+
+          <article class="matter-card">
+            <p class="matter-type">Financial Services Regulation</p>
+            <h3 class="matter-title">MAS enforcement response</h3>
+            <p class="matter-geo">Singapore</p>
+            <p class="matter-desc">
+              Represented licensed payment institution in MAS supervisory
+              investigation. Matter resolved without formal action.
+            </p>
+          </article>
+
+          <article class="matter-card">
+            <p class="matter-type">Arbitration</p>
+            <h3 class="matter-title">SIAC arbitration — technology sector</h3>
+            <p class="matter-geo">International</p>
+            <p class="matter-desc">
+              Acted for respondent in USD 12M software licensing dispute. Award
+              in favour of client.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="section-inner">
+        <p class="section-tag">Client Perspectives</p>
+        <h2 class="section-heading" id="testimonials-heading">
+          What Clients Say
+        </h2>
+        <div class="testimonials-grid" id="testimonials-grid">
+          <article class="testimonial-card">
+            <p class="testimonial-quote">
+              Meridian gave us a clear recommendation when our other advisers
+              were still outlining options. That is what you need when a
+              decision has to be made.
+            </p>
+            <div class="testimonial-attr">
+              <strong>CFO, Singapore fintech company</strong>
+              Name withheld by request
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="testimonial-quote">
+              The cross-border dimension of our matter was handled with a
+              precision that surprised us. They knew the Malaysian side as well
+              as the Singapore side.
+            </p>
+            <div class="testimonial-attr">
+              <strong>Group General Counsel</strong>
+              Kuala Lumpur conglomerate
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="testimonial-quote">
+              We've worked with larger firms on similar matters. Meridian was
+              faster, more direct, and the senior partner was personally
+              available throughout.
+            </p>
+            <div class="testimonial-attr">
+              <strong>CEO, Australian resources company</strong>
+              &nbsp;
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPEAK WITH US -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="section-inner">
+        <p class="section-tag">Enquiries</p>
+        <h2 class="section-heading" id="contact-heading">Speak with Us</h2>
+        <div class="contact-grid">
+          <div class="contact-left">
+            <p class="contact-info-label">Office</p>
+            <p class="contact-address">
+              Marina Bay Financial Centre<br />
+              Tower 2, 10 Marina Boulevard<br />
+              #36-01<br />
+              Singapore 018983
+            </p>
+            <div class="contact-detail">
+              <a href="tel:+6562218840">+65 6221 8840</a>
+              <a href="mailto:enquiries@meridianchambers.com.sg"
+                >enquiries@meridianchambers.com.sg</a
+              >
+            </div>
+            <p class="contact-hours">Mon–Fri &nbsp;·&nbsp; 9:00–18:00 SGT</p>
+          </div>
+
+          <form
+            class="contact-form"
+            id="contact-form"
+            onsubmit="handleSubmit(event)"
+            novalidate
+          >
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  required
+                  placeholder="Your full name"
+                />
+              </div>
+              <div class="form-group">
+                <label for="company">Company</label>
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  autocomplete="organization"
+                  placeholder="Company or organisation"
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+                placeholder="you@company.com"
+              />
+            </div>
+            <div class="form-group">
+              <label for="matter-type">Matter Type</label>
+              <select id="matter-type" name="matter-type" required>
+                <option value="" disabled selected>
+                  Select a practice area
+                </option>
+                <option value="litigation">Commercial Litigation</option>
+                <option value="ma">Corporate M&amp;A</option>
+                <option value="financial">Financial Services</option>
+                <option value="arbitration">Arbitration</option>
+                <option value="employment">Employment</option>
+                <option value="regulatory">Regulatory</option>
+                <option value="general">General Enquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="description">Brief Description of Matter</label>
+              <textarea
+                id="description"
+                name="description"
+                placeholder="Please describe your matter briefly. All communications are treated as confidential."
+              ></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Send Enquiry →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer role="contentinfo">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <p class="footer-firm">Meridian Chambers</p>
+          <p class="footer-addr">
+            Marina Bay Financial Centre, Tower 2, 10 Marina Boulevard, #36-01,
+            Singapore 018983<br />
+            <a href="tel:+6562218840">+65 6221 8840</a> &nbsp;·&nbsp;
+            <a href="mailto:enquiries@meridianchambers.com.sg"
+              >enquiries@meridianchambers.com.sg</a
+            >
+          </p>
+        </div>
+        <div class="footer-right">
+          <p class="footer-est">Est. 2008 · Marina Bay, Singapore</p>
+          <p class="footer-credit">
+            Site by
+            <a href="https://rightontech.org" target="_blank" rel="noopener"
+              >Right On Technologies</a
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script>
+      // ── Register ScrollTrigger
+      gsap.registerPlugin(ScrollTrigger);
+
+      // ── Hero entrance — slow, measured
+      gsap.from("#hero-content", {
+        x: -20,
+        opacity: 0,
+        duration: 1.0,
+        ease: "power2.inOut",
+        delay: 0.2,
+      });
+
+      // ── Practice cards — fade up slowly on scroll
+      gsap.utils.toArray(".practice-card").forEach(function (card, i) {
+        gsap.to(card, {
+          scrollTrigger: {
+            trigger: card,
+            start: "top 88%",
+            toggleActions: "play none none none",
+          },
+          opacity: 1,
+          y: 0,
+          duration: 1.2,
+          ease: "power2.inOut",
+          delay: i * 0.1,
+        });
+      });
+
+      // ── Partner cards — emerge on scroll
+      gsap.utils.toArray(".partner-card").forEach(function (card, i) {
+        gsap.to(card, {
+          scrollTrigger: {
+            trigger: card,
+            start: "top 85%",
+            toggleActions: "play none none none",
+          },
+          opacity: 1,
+          y: 0,
+          duration: 1.3,
+          ease: "power2.inOut",
+          delay: i * 0.12,
+        });
+      });
+
+      // ── Approach section — fade in
+      gsap.from(".approach-inner", {
+        scrollTrigger: {
+          trigger: "#approach",
+          start: "top 75%",
+          toggleActions: "play none none none",
+        },
+        opacity: 0,
+        y: 20,
+        duration: 1.2,
+        ease: "power2.inOut",
+      });
+
+      // ── Matter cards
+      gsap.utils.toArray(".matter-card").forEach(function (card, i) {
+        gsap.to(card, {
+          scrollTrigger: {
+            trigger: card,
+            start: "top 88%",
+            toggleActions: "play none none none",
+          },
+          opacity: 1,
+          y: 0,
+          duration: 1.1,
+          ease: "power2.inOut",
+          delay: i * 0.1,
+        });
+      });
+
+      // ── Testimonial cards
+      gsap.utils.toArray(".testimonial-card").forEach(function (card, i) {
+        gsap.to(card, {
+          scrollTrigger: {
+            trigger: card,
+            start: "top 88%",
+            toggleActions: "play none none none",
+          },
+          opacity: 1,
+          y: 0,
+          duration: 1.1,
+          ease: "power2.inOut",
+          delay: i * 0.12,
+        });
+      });
+
+      // ── Nav scroll shadow
+      window.addEventListener("scroll", function () {
+        var nav = document.getElementById("main-nav");
+        if (window.scrollY > 10) {
+          nav.style.boxShadow = "0 1px 16px rgba(15,25,35,0.06)";
+        } else {
+          nav.style.boxShadow = "none";
+        }
+      });
+
+      // ── Mobile menu
+      var hamburger = document.getElementById("hamburger");
+      var mobileMenu = document.getElementById("mobile-menu");
+      var menuOpen = false;
+
+      hamburger.addEventListener("click", function () {
+        menuOpen = !menuOpen;
+        hamburger.setAttribute("aria-expanded", menuOpen);
+        if (menuOpen) {
+          mobileMenu.classList.add("open");
+          mobileMenu.style.display = "block";
+          setTimeout(function () {
+            mobileMenu.style.opacity = "1";
+            mobileMenu.style.transform = "translateY(0)";
+          }, 10);
+        } else {
+          closeMobileMenu();
+        }
+      });
+
+      function closeMobileMenu() {
+        menuOpen = false;
+        hamburger.setAttribute("aria-expanded", false);
+        mobileMenu.classList.remove("open");
+        mobileMenu.style.opacity = "0";
+        mobileMenu.style.transform = "translateY(-10px)";
+        setTimeout(function () {
+          if (!menuOpen) mobileMenu.style.display = "none";
+        }, 300);
+      }
+
+      // ── Form submission
+      function handleSubmit(e) {
+        e.preventDefault();
+        var btn = e.target.querySelector(".btn-submit");
+        btn.textContent = "Enquiry Sent";
+        btn.style.background = "#2c5f3f";
+        btn.disabled = true;
+        setTimeout(function () {
+          e.target.reset();
+          btn.textContent = "Send Enquiry →";
+          btn.style.background = "";
+          btn.disabled = false;
+        }, 3500);
+      }
+    </script>
+  </body>
+</html>
